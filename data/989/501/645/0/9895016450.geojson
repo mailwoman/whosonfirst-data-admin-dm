@@ -9,6 +9,18 @@
     "geom:bbox":"-61.39375,15.39298,-61.39375,15.39298",
     "geom:latitude":15.39298,
     "geom:longitude":-61.39375,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Warner",
+    "gn:country_code":"DM",
+    "gn:dem":338,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11897827,
+    "gn:latitude":15.39298,
+    "gn:longitude":-61.39375,
+    "gn:modification_date":"2020-04-11",
+    "gn:name":"Warner",
+    "gn:timezone":"America/Dominica",
     "iso:country":"DM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85670527 (Saint Paul), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11897827: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11897827"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895016450,
-    "wof:lastmodified":1795735193,
+    "wof:lastmodified":1795932455,
     "wof:name":"Warner",
     "wof:parent_id":85670527,
     "wof:placetype":"locality",

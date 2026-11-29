@@ -9,6 +9,18 @@
     "geom:bbox":"-61.45939,15.55281,-61.45939,15.55281",
     "geom:latitude":15.55281,
     "geom:longitude":-61.45939,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Picard",
+    "gn:country_code":"DM",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11897829,
+    "gn:latitude":15.55281,
+    "gn:longitude":-61.45939,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Picard",
+    "gn:timezone":"America/Dominica",
     "iso:country":"DM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85670509 (Saint John), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11897829: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11897829"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895016451,
-    "wof:lastmodified":1795735193,
+    "wof:lastmodified":1795932455,
     "wof:name":"Picard",
     "wof:parent_id":85670509,
     "wof:placetype":"locality",

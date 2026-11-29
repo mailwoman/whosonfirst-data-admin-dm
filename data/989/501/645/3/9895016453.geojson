@@ -9,6 +9,18 @@
     "geom:bbox":"-61.35756,15.31299,-61.35756,15.31299",
     "geom:latitude":15.31299,
     "geom:longitude":-61.35756,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Copt Hall Estate",
+    "gn:country_code":"DM",
+    "gn:dem":117,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12151286,
+    "gn:latitude":15.31299,
+    "gn:longitude":-61.35756,
+    "gn:modification_date":"2020-04-11",
+    "gn:name":"Copt Hall Estate",
+    "gn:timezone":"America/Dominica",
     "iso:country":"DM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85670503 (Saint George), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12151286: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12151286"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895016453,
-    "wof:lastmodified":1795735193,
+    "wof:lastmodified":1795932455,
     "wof:name":"Copt Hall Estate",
     "wof:parent_id":85670503,
     "wof:placetype":"locality",

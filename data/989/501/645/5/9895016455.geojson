@@ -9,6 +9,18 @@
     "geom:bbox":"-61.37698,15.28919,-61.37698,15.28919",
     "geom:latitude":15.28919,
     "geom:longitude":-61.37698,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Citronniere",
+    "gn:country_code":"DM",
+    "gn:dem":27,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12160987,
+    "gn:latitude":15.28919,
+    "gn:longitude":-61.37698,
+    "gn:modification_date":"2020-05-11",
+    "gn:name":"Citronni\u00e8re",
+    "gn:timezone":"America/Dominica",
     "iso:country":"DM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85670503 (Saint George), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12160987: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12160987"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895016455,
-    "wof:lastmodified":1795735193,
+    "wof:lastmodified":1795932455,
     "wof:name":"Citronni\u00e8re",
     "wof:parent_id":85670503,
     "wof:placetype":"locality",

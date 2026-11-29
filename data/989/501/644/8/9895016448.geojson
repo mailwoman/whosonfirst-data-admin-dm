@@ -9,6 +9,18 @@
     "geom:bbox":"-61.40314,15.37145,-61.40314,15.37145",
     "geom:latitude":15.37145,
     "geom:longitude":-61.40314,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Jimmit",
+    "gn:country_code":"DM",
+    "gn:dem":36,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11897808,
+    "gn:latitude":15.37145,
+    "gn:longitude":-61.40314,
+    "gn:modification_date":"2020-04-11",
+    "gn:name":"Jimmit",
+    "gn:timezone":"America/Dominica",
     "iso:country":"DM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85670527 (Saint Paul), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11897808: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11897808"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895016448,
-    "wof:lastmodified":1795735193,
+    "wof:lastmodified":1795932455,
     "wof:name":"Jimmit",
     "wof:parent_id":85670527,
     "wof:placetype":"locality",

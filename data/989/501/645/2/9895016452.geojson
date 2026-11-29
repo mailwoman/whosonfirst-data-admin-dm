@@ -9,6 +9,18 @@
     "geom:bbox":"-61.38572,15.37359,-61.38572,15.37359",
     "geom:latitude":15.37359,
     "geom:longitude":-61.38572,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Bon Repos",
+    "gn:country_code":"DM",
+    "gn:dem":246,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12151279,
+    "gn:latitude":15.37359,
+    "gn:longitude":-61.38572,
+    "gn:modification_date":"2020-04-11",
+    "gn:name":"Bon Repos",
+    "gn:timezone":"America/Dominica",
     "iso:country":"DM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85670527 (Saint Paul), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12151279: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12151279"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895016452,
-    "wof:lastmodified":1795735193,
+    "wof:lastmodified":1795932455,
     "wof:name":"Bon Repos",
     "wof:parent_id":85670527,
     "wof:placetype":"locality",
